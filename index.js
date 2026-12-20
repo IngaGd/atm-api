@@ -84,10 +84,6 @@ server.post("/deposit", (req, res) => {
   const transaction = {};
   let amountForMap = amount;
 
-  // const keys = atm.keys();
-  // const atmBanknotes = [...keys].filter((key) => typeof key === "number");
-  // const sortedKeys = atmBanknotes.sort((a, b) => b - a);
-
   const sortedBanknotes = getBanknotesDescending(atm);
 
   for (const key of sortedBanknotes) {
